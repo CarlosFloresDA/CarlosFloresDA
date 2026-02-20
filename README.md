@@ -14,8 +14,6 @@ This is my space to share dashboards, templates, and experiments — all built f
 ---
 ## A Bit About Me
 - 🎯 I love turning chaos into clean logic
-- 🧠 I teach what I learn through Carlos Analiza
+- 🧠 I teach what I learn through CarlosFloresDA in YT
 - 🛠️ I enjoy building tools that actually get used
 - 🎮 Hobbies: gaming, data puzzles, and making things better
-
-¿Quieres que lo traduzca al español para tu portafolio bilingüe? ¿O prefieres una versión más enfocada en tu identidad andina o en tu canal Carlos Analiza?
